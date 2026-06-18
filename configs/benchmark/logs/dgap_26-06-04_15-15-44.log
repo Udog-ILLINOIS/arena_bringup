@@ -1,0 +1,13 @@
+run dgap_26-06-04_15-15-44
+of contest dgap with 1 contestants
+on suite map_empty with 5 stages
+total of 50 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 751285955\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: smartgap_scenario13.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1780600544.948449: 	C [1/1] dgap
+1780600544.948644: 		S [1/5] empty_scenario_0
+1780600544.994589: 3679808
+1780600555.607321: 			E [01/10]

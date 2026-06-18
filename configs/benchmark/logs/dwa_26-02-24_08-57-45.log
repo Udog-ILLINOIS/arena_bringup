@@ -1,0 +1,21 @@
+run dwa_26-02-24_08-57-45
+of contest dwa with 1 contestants
+on suite hospital_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1771941465.874201: 	C [1/1] dwa
+1771941465.874405: 		S [01/26] arena_hospital_large_scenario_0
+1771941465.912693: 1975130
+1771941476.227621: 			E [1/1]
+1771941508.857017: 		S [02/26] arena_hospital_large_scenario_1
+1771941509.025350: 			E [1/1]
+1771941549.323258: 		S [03/26] arena_hospital_large_scenario_2
+1771941549.507319: 			E [1/1]
+1771941599.182181: 		S [04/26] arena_hospital_large_scenario_3
+1771941599.340832: 			E [1/1]
+1771941654.077950: 		S [05/26] arena_hospital_large_scenario_4
+1771941654.236023: 			E [1/1]

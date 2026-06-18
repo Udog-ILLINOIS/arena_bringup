@@ -1,0 +1,20 @@
+stages:
+  - name: vision
+    episodes: 1
+    robot: rto
+    map: map_empty
+    tm_robots: scenario
+    tm_obstacles: scenario
+    config:
+      SCENARIO:
+        file: vision.json
+
+  - name: vision
+    episodes: 1
+    robot: rto
+    map: factory
+    tm_robots: scenario
+    tm_obstacles: scenario
+    config:
+      SCENARIO:
+        file: vision.json

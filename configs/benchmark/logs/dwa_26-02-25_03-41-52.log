@@ -1,0 +1,51 @@
+run dwa_26-02-25_03-41-52
+of contest dwa with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1772008912.059887: 	C [1/1] dwa
+1772008912.060259: 		S [01/26] empty_scenario_0
+1772008912.095860: 2278124
+1772008922.147122: 			E [1/1]
+1772008954.585623: 		S [02/26] empty_scenario_1
+1772008954.709692: 			E [1/1]
+1772008986.956452: 		S [03/26] empty_scenario_2
+1772008987.070050: 			E [1/1]
+1772009022.128155: 		S [04/26] empty_scenario_3
+1772009022.237200: 			E [1/1]
+1772009056.505033: 		S [05/26] empty_scenario_4
+1772009056.631469: 			E [1/1]
+1772009243.048801: 		S [06/26] empty_scenario_5
+1772009243.175889: 			E [1/1]
+1772009431.570721: 		S [07/26] empty_scenario_6
+1772009431.692033: 			E [1/1]
+1772009619.844978: 		S [08/26] empty_scenario_7
+1772009619.965777: 			E [1/1]
+1772009807.426994: 		S [09/26] empty_scenario_8
+1772009807.551916: 			E [1/1]
+1772009995.265302: 		S [10/26] empty_scenario_9
+1772009995.413059: 			E [1/1]
+1772010183.190145: 		S [11/26] empty_scenario_10
+1772010183.319117: 			E [1/1]
+1772010370.408162: 		S [12/26] empty_scenario_11
+1772010370.541111: 			E [1/1]
+1772010558.386154: 		S [13/26] empty_scenario_12
+1772010558.514056: 			E [1/1]
+1772010746.203435: 		S [14/26] empty_scenario_13
+1772010746.334205: 			E [1/1]
+1772010933.890828: 		S [15/26] empty_scenario_14
+1772010934.019252: 			E [1/1]
+1772011121.979577: 		S [16/26] empty_scenario_15
+1772011122.113225: 			E [1/1]
+1772011309.489313: 		S [17/26] empty_scenario_16
+1772011309.620771: 			E [1/1]
+1772011497.205611: 		S [18/26] empty_scenario_17
+1772011497.348793: 			E [1/1]
+1772011685.022644: 		S [19/26] empty_scenario_18
+1772011685.152143: 			E [1/1]
+1772011872.077991: 		S [20/26] empty_scenario_19
+1772011872.209029: 			E [1/1]

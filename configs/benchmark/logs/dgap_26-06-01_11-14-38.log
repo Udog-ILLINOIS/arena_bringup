@@ -1,0 +1,13 @@
+run dgap_26-06-01_11-14-38
+of contest dgap with 1 contestants
+on suite 50ped_daniel with 10 stages
+total of 19 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 843009320\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: 0_50ped_middle_start_v4.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1780326878.660421: 	C [1/1] dgap
+1780326878.660633: 		S [01/10] gru_learn_scenario_2
+1780326878.695244: 3144953
+1780326889.435224: 			E [1/1]

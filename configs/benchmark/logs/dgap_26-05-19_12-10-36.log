@@ -1,0 +1,45 @@
+run dgap_26-05-19_12-10-36
+of contest dgap with 1 contestants
+on suite comprehensive_hospital with 11 stages
+total of 22 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1779207036.553049: 	C [1/1] dgap
+1779207036.553436: 		S [01/11] arena_hospital_large_scenario_0
+1779207036.589003: 46642
+1779207047.570138: 			E [1/2]
+1779207074.317362: 			E [2/2]
+1779207101.068375: 		S [02/11] arena_hospital_large_scenario_1
+1779207101.263227: 			E [1/2]
+1779207132.145558: 			E [2/2]
+1779207159.027813: 		S [03/11] arena_hospital_large_scenario_2
+1779207159.222779: 			E [1/2]
+1779207219.566376: 			E [2/2]
+1779207257.164882: 		S [04/11] arena_hospital_large_scenario_3
+1779207257.327104: 			E [1/2]
+1779207295.119640: 			E [2/2]
+1779207355.586030: 		S [05/11] arena_hospital_large_scenario_4
+1779207355.719994: 			E [1/2]
+1779207421.575697: 			E [2/2]
+1779207490.871766: 		S [06/11] arena_hospital_large_scenario_5
+1779207491.019685: 			E [1/2]
+1779207576.020087: 			E [2/2]
+1779207599.560946: 		S [07/11] arena_hospital_large_scenario_6
+1779207599.749901: 			E [1/2]
+1779207625.370684: 			E [2/2]
+1779207656.303486: 		S [08/11] arena_hospital_large_scenario_7
+1779207656.487942: 			E [1/2]
+1779207693.544778: 			E [2/2]
+1779207733.448734: 		S [09/11] arena_hospital_large_scenario_8
+1779207733.611274: 			E [1/2]
+1779207771.796053: 			E [2/2]
+1779207844.076085: 		S [10/11] arena_hospital_large_scenario_9
+1779207844.272055: 			E [1/2]
+1779207925.636786: 			E [2/2]
+1779208015.781773: 		S [11/11] arena_hospital_large_scenario_10
+1779208015.947722: 			E [1/2]
+1779208064.219771: 			E [2/2]
+1779208113.940377: BENCHMARK COMPLETED SUCCESSFULLY

@@ -1,0 +1,45 @@
+run dgap_26-03-05_06-02-19
+of contest dgap with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1772708539.256118: 	C [1/1] dgap
+1772708539.256356: 		S [01/26] empty_scenario_0
+1772708539.296517: 295842
+1772708548.967225: 			E [1/1]
+1772708592.744477: 		S [02/26] empty_scenario_1
+1772708592.864087: 			E [1/1]
+1772708637.591926: 		S [03/26] empty_scenario_2
+1772708637.702664: 			E [1/1]
+1772708688.127913: 		S [04/26] empty_scenario_3
+1772708688.250245: 			E [1/1]
+1772708738.470469: 		S [05/26] empty_scenario_4
+1772708738.584738: 			E [1/1]
+1772708788.321788: 		S [06/26] empty_scenario_5
+1772708788.435665: 			E [1/1]
+1772708839.132437: 		S [07/26] empty_scenario_6
+1772708839.251877: 			E [1/1]
+1772709027.699392: 		S [08/26] empty_scenario_7
+1772709027.827532: 			E [1/1]
+1772709216.038077: 		S [09/26] empty_scenario_8
+1772709216.161559: 			E [1/1]
+1772709405.142884: 		S [10/26] empty_scenario_9
+1772709405.297593: 			E [1/1]
+1772709594.049473: 		S [11/26] empty_scenario_10
+1772709594.176809: 			E [1/1]
+1772709782.895217: 		S [12/26] empty_scenario_11
+1772709783.017443: 			E [1/1]
+1772709972.071107: 		S [13/26] empty_scenario_12
+1772709972.192231: 			E [1/1]
+1772710160.732064: 		S [14/26] empty_scenario_13
+1772710160.858113: 			E [1/1]
+1772710350.061681: 		S [15/26] empty_scenario_14
+1772710350.197932: 			E [1/1]
+1772710538.733414: 		S [16/26] empty_scenario_15
+1772710538.861341: 			E [1/1]
+1772710727.697258: 		S [17/26] empty_scenario_16
+1772710727.829263: 			E [1/1]

@@ -1,0 +1,43 @@
+run dgap_26-03-03_20-35-52
+of contest dgap with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1772588152.782987: 	C [1/1] dgap
+1772588152.783712: 		S [01/26] empty_scenario_0
+1772588152.821474: 3779595
+1772588162.522281: 			E [1/1]
+1772588209.731609: 		S [02/26] empty_scenario_1
+1772588209.871248: 			E [1/1]
+1772588250.562910: 		S [03/26] empty_scenario_2
+1772588250.681678: 			E [1/1]
+1772588295.744490: 		S [04/26] empty_scenario_3
+1772588295.864284: 			E [1/1]
+1772588347.332056: 		S [05/26] empty_scenario_4
+1772588347.449241: 			E [1/1]
+1772588403.709689: 		S [06/26] empty_scenario_5
+1772588403.826642: 			E [1/1]
+1772588456.887850: 		S [07/26] empty_scenario_6
+1772588457.004558: 			E [1/1]
+1772588645.367235: 		S [08/26] empty_scenario_7
+1772588645.486659: 			E [1/1]
+1772588835.250694: 		S [09/26] empty_scenario_8
+1772588835.374226: 			E [1/1]
+1772589024.117396: 		S [10/26] empty_scenario_9
+1772589024.262150: 			E [1/1]
+1772589213.308261: 		S [11/26] empty_scenario_10
+1772589213.430320: 			E [1/1]
+1772589402.016117: 		S [12/26] empty_scenario_11
+1772589402.142332: 			E [1/1]
+1772589590.993526: 		S [13/26] empty_scenario_12
+1772589591.117453: 			E [1/1]
+1772589780.790595: 		S [14/26] empty_scenario_13
+1772589780.923158: 			E [1/1]
+1772589970.894078: 		S [15/26] empty_scenario_14
+1772589971.040833: 			E [1/1]
+1772590161.134905: 		S [16/26] empty_scenario_15
+1772590161.271020: 			E [1/1]

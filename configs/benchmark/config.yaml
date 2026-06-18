@@ -1,0 +1,8 @@
+suite:
+  config: comprehensive_factory.yaml # CS6_interrupting.yaml 
+
+contest:
+  config: dgap.yaml # basic.yaml
+
+general:
+  simulator: flatland

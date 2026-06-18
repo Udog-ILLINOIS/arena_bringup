@@ -1,0 +1,14 @@
+run dgap_26-05-19_11-49-56
+of contest dgap with 1 contestants
+on suite CS6_interrupting with 1 stages
+total of 1 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1779205796.680547: 	C [1/1] dgap
+1779205796.680761: 		S [1/1] CS6_interrupting
+1779205796.723306: 25328
+1779205806.594711: 			E [1/1]
+1779205820.582579: BENCHMARK COMPLETED SUCCESSFULLY

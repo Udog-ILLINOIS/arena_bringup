@@ -1,0 +1,46 @@
+run dgap_26-01-07_15-08-21
+of contest dgap with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1767816501.119990: 	C [1/1] dgap
+1767816501.120410: 		S [01/26] empty_scenario_0
+1767816501.160948: 149729
+1767816511.551049: 			E [1/1]
+1767816572.299555: 		S [02/26] empty_scenario_1
+1767816572.452872: 			E [1/1]
+1767816635.344703: 		S [03/26] empty_scenario_2
+1767816635.483715: 			E [1/1]
+1767816704.299621: 		S [04/26] empty_scenario_3
+1767816704.422572: 			E [1/1]
+1767816772.334888: 		S [05/26] empty_scenario_4
+1767816772.470809: 			E [1/1]
+1767816869.645241: 		S [06/26] empty_scenario_5
+1767816869.771118: 			E [1/1]
+1767816953.075604: 		S [07/26] empty_scenario_6
+1767816953.202733: 			E [1/1]
+1767817025.083194: 		S [08/26] empty_scenario_7
+1767817025.286933: 			E [1/1]
+1767817086.012583: 		S [09/26] empty_scenario_8
+1767817086.149654: 			E [1/1]
+1767817175.240782: 		S [10/26] empty_scenario_9
+1767817175.400837: 			E [1/1]
+1767817253.397890: 		S [11/26] empty_scenario_10
+1767817253.520088: 			E [1/1]
+1767817334.507252: 		S [12/26] empty_scenario_11
+1767817334.681851: 			E [1/1]
+1767817413.624015: 		S [13/26] empty_scenario_12
+1767817413.756551: 			E [1/1]
+1767817476.511871: 		S [14/26] empty_scenario_13
+1767817476.669003: 			E [1/1]
+1767817553.156022: 		S [15/26] empty_scenario_14
+1767817553.295356: 			E [1/1]
+1767817626.572296: 		S [16/26] empty_scenario_15
+1767817626.702196: 			E [1/1]
+1767817696.945506: 		S [17/26] empty_scenario_16
+1767817697.095724: 			E [1/1]
+1767817773.347483: 		S [18/26] empty_scenario_17

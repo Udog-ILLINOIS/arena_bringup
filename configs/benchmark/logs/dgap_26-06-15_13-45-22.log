@@ -1,0 +1,13 @@
+run dgap_26-06-15_13-45-22
+of contest dgap with 1 contestants
+on suite airport_lanes with 10 stages
+total of 30 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 843009320\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: 0_50ped_middle_start_v4.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1781545522.328029: 	C [1/1] dgap
+1781545522.328400: 		S [01/10] empty_scenario_0
+1781545522.369053: 1613399
+1781545532.943506: 			E [1/3]

@@ -1,0 +1,9 @@
+suite:
+  config: comprehensive.yaml
+  # scale_episodes: 1
+
+contest:
+  config: mpc.yaml
+
+general:
+  simulator: flatland

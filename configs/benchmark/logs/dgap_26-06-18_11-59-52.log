@@ -1,0 +1,19 @@
+run dgap_26-06-18_11-59-52
+of contest dgap with 1 contestants
+on suite comprehensive_factory with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 843009320\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: 0_50ped_middle_start_v4.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1"
+================================================================================
+
+1781798392.063115: 	C [1/1] dgap
+1781798392.063287: 		S [01/26] factory_scenario_0
+1781798392.186661: 2510310
+1781798403.402001: 			E [1/1]
+1781798478.808846: 		S [02/26] factory_scenario_1
+1781798478.959789: 			E [1/1]
+1781798540.283680: 		S [03/26] factory_scenario_2
+1781798540.433628: 			E [1/1]
+1781798595.543353: 		S [04/26] factory_scenario_3
+1781798595.699441: 			E [1/1]

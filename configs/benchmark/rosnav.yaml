@@ -1,0 +1,9 @@
+suite:
+  config: roscomprehensivenav.yaml
+  # scale_episodes: 1
+
+contest:
+  config: rosnav.yaml
+
+general:
+  simulator: flatland

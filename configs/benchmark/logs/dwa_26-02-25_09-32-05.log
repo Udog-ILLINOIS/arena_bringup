@@ -1,0 +1,45 @@
+run dwa_26-02-25_09-32-05
+of contest dwa with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1772029925.525793: 	C [1/1] dwa
+1772029925.525942: 		S [01/26] empty_scenario_0
+1772029925.561314: 2339094
+1772029935.577794: 			E [1/1]
+1772029968.459344: 		S [02/26] empty_scenario_1
+1772029968.575783: 			E [1/1]
+1772030155.908634: 		S [03/26] empty_scenario_2
+1772030156.030878: 			E [1/1]
+1772030343.483229: 		S [04/26] empty_scenario_3
+1772030343.605063: 			E [1/1]
+1772030531.344358: 		S [05/26] empty_scenario_4
+1772030531.467656: 			E [1/1]
+1772030719.280348: 		S [06/26] empty_scenario_5
+1772030719.411298: 			E [1/1]
+1772030906.704066: 		S [07/26] empty_scenario_6
+1772030906.822505: 			E [1/1]
+1772031094.223941: 		S [08/26] empty_scenario_7
+1772031094.350784: 			E [1/1]
+1772031281.978535: 		S [09/26] empty_scenario_8
+1772031282.096194: 			E [1/1]
+1772031469.550429: 		S [10/26] empty_scenario_9
+1772031469.697751: 			E [1/1]
+1772031657.767047: 		S [11/26] empty_scenario_10
+1772031657.887459: 			E [1/1]
+1772031845.782351: 		S [12/26] empty_scenario_11
+1772031845.904094: 			E [1/1]
+1772032033.329033: 		S [13/26] empty_scenario_12
+1772032033.451946: 			E [1/1]
+1772032220.567528: 		S [14/26] empty_scenario_13
+1772032220.700816: 			E [1/1]
+1772032408.561841: 		S [15/26] empty_scenario_14
+1772032408.688533: 			E [1/1]
+1772032595.805689: 		S [16/26] empty_scenario_15
+1772032595.929878: 			E [1/1]
+1772032783.117812: 		S [17/26] empty_scenario_16
+1772032783.241835: 			E [1/1]

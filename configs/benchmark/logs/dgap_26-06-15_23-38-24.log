@@ -1,0 +1,13 @@
+run dgap_26-06-15_23-38-24
+of contest dgap with 1 contestants
+on suite CS2_overtaking with 1 stages
+total of 1 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 843009320\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: 0_50ped_middle_start_v4.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1"
+================================================================================
+
+1781581104.737568: 	C [1/1] dgap
+1781581104.737810: 		S [1/1] CS2_overtaking
+1781581104.765062: 1832947
+1781581104.794975: 1832943

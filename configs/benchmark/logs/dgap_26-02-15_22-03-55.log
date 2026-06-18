@@ -1,0 +1,64 @@
+run dgap_26-02-15_22-03-55
+of contest dgap with 1 contestants
+on suite hospital_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1771211035.356611: 	C [1/1] dgap
+1771211035.356869: 		S [01/26] arena_hospital_large_scenario_0
+1771211035.401574: 16005
+1771211046.517040: 			E [1/1]
+1771211077.423889: 		S [02/26] arena_hospital_large_scenario_1
+1771211077.611116: 			E [1/1]
+1771211110.529054: 		S [03/26] arena_hospital_large_scenario_2
+1771211110.686460: 			E [1/1]
+1771211143.183526: 		S [04/26] arena_hospital_large_scenario_3
+1771211143.382449: 			E [1/1]
+1771211184.056552: 		S [05/26] arena_hospital_large_scenario_4
+1771211184.277648: 			E [1/1]
+1771211249.936416: 		S [06/26] arena_hospital_large_scenario_5
+1771211250.118131: 			E [1/1]
+1771211314.942767: 		S [07/26] arena_hospital_large_scenario_6
+1771211315.108310: 			E [1/1]
+1771211341.172023: 		S [08/26] arena_hospital_large_scenario_7
+1771211341.338094: 			E [1/1]
+1771211372.413556: 		S [09/26] arena_hospital_large_scenario_8
+1771211372.596057: 			E [1/1]
+1771211404.153000: 		S [10/26] arena_hospital_large_scenario_9
+1771211404.317355: 			E [1/1]
+1771211464.962415: 		S [11/26] arena_hospital_large_scenario_10
+1771211465.133676: 			E [1/1]
+1771211520.138113: 		S [12/26] arena_hospital_large_scenario_11
+1771211520.307695: 			E [1/1]
+1771211562.179488: 		S [13/26] arena_hospital_large_scenario_12
+1771211562.371230: 			E [1/1]
+1771211609.214894: 		S [14/26] arena_hospital_large_scenario_13
+1771211609.370428: 			E [1/1]
+1771211645.350585: 		S [15/26] arena_hospital_large_scenario_14
+1771211645.563050: 			E [1/1]
+1771211701.322672: 		S [16/26] arena_hospital_large_scenario_15
+1771211701.536268: 			E [1/1]
+1771211756.754977: 		S [17/26] arena_hospital_large_scenario_16
+1771211756.920972: 			E [1/1]
+1771211814.282410: 		S [18/26] arena_hospital_large_scenario_17
+1771211814.444053: 			E [1/1]
+1771211862.418812: 		S [19/26] arena_hospital_large_scenario_18
+1771211862.619132: 			E [1/1]
+1771211903.816598: 		S [20/26] arena_hospital_large_scenario_19
+1771211904.010112: 			E [1/1]
+1771211945.028044: 		S [21/26] arena_hospital_large_scenario_20
+1771211945.239035: 			E [1/1]
+1771211974.481137: 		S [22/26] arena_hospital_large_scenario_21
+1771211974.694362: 			E [1/1]
+1771212052.757951: 		S [23/26] arena_hospital_large_scenario_22
+1771212052.947830: 			E [1/1]
+1771212102.237761: 		S [24/26] arena_hospital_large_scenario_23
+1771212102.426483: 			E [1/1]
+1771212148.261009: 		S [25/26] arena_hospital_large_scenario_24
+1771212148.474787: 			E [1/1]
+1771212181.276069: 		S [26/26] arena_hospital_large_scenario_25
+1771212181.464940: 			E [1/1]
+1771212206.234584: BENCHMARK COMPLETED SUCCESSFULLY

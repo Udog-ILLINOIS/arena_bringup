@@ -1,0 +1,131 @@
+stages:
+  - name: empty_scenario_0
+    episodes: 3
+    robot: rto
+    map: map_empty
+    tm_robots: scenario
+    tm_obstacles: scenario
+    config:
+      SCENARIO:
+        file: airport_49.json
+
+  - name: empty_scenario_1
+    episodes: 3
+    robot: rto
+    map: map_empty
+    tm_robots: scenario
+    tm_obstacles: scenario
+    config:
+      SCENARIO:
+        file: airport_49_2.json
+
+  - name: empty_scenario_2
+    episodes: 3
+    robot: rto
+    map: map_empty
+    tm_robots: scenario
+    tm_obstacles: scenario
+    config:
+      SCENARIO:
+        file: airport_49_3.json
+
+  - name: empty_scenario_3
+    episodes: 3
+    robot: rto
+    map: map_empty
+    tm_robots: scenario
+    tm_obstacles: scenario
+    config:
+      SCENARIO:
+        file: airport_49_4.json
+
+  - name: empty_scenario_4
+    episodes: 3
+    robot: rto
+    map: map_empty
+    tm_robots: scenario
+    tm_obstacles: scenario
+    config:
+      SCENARIO:
+        file: airport_49_5.json
+
+
+  # - name: empty_scenario_1
+  #   episodes: 1
+  #   robot: rto
+  #   map: map_empty
+  #   tm_robots: scenario
+  #   tm_obstacles: scenario
+  #   config:
+  #     SCENARIO:
+  #       file: 1.json
+
+  # - name: empty_scenario_2
+  #   episodes: 1
+  #   robot: rto
+  #   map: map_empty
+  #   tm_robots: scenario
+  #   tm_obstacles: scenario
+  #   config:
+  #     SCENARIO:
+  #       file: 2.json
+
+  # - name: empty_scenario_3
+  #   episodes: 1
+  #   robot: rto
+  #   map: map_empty
+  #   tm_robots: scenario
+  #   tm_obstacles: scenario
+  #   config:
+  #     SCENARIO:
+  #       file: 3.json
+
+  # - name: empty_scenario_4
+  #   episodes: 1
+  #   robot: rto
+  #   map: map_empty
+  #   tm_robots: scenario
+  #   tm_obstacles: scenario
+  #   config:
+  #     SCENARIO:
+  #       file: 4.json
+
+  # - name: empty_scenario_5
+  #   episodes: 1
+  #   robot: rto
+  #   map: map_empty
+  #   tm_robots: scenario
+  #   tm_obstacles: scenario
+  #   config:
+  #     SCENARIO:
+  #       file: 5.json        
+
+#  - name: empty_scenario_10
+#    episodes: 1
+#    robot: rto
+#    map: map_empty
+#    tm_robots: scenario
+#    tm_obstacles: scenario
+#    config:
+#      SCENARIO:
+#        file: 10.json
+
+#  - name: empty_scenario_15
+#    episodes: 1
+#    robot: rto
+#    map: map_empty
+#    tm_robots: scenario
+#    tm_obstacles: scenario
+#    config:
+#      SCENARIO:
+#        file: 15.json
+
+#  - name: empty_scenario_20
+#    episodes: 1
+#    robot: rto
+#    map: map_empty
+#    tm_robots: scenario
+#    tm_obstacles: scenario
+#    config:
+#      SCENARIO:
+#        file: 20.json          

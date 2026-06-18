@@ -1,0 +1,64 @@
+run dgap_26-03-04_23-18-37
+of contest dgap with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1772684317.179225: 	C [1/1] dgap
+1772684317.179407: 		S [01/26] empty_scenario_0
+1772684317.215388: 96597
+1772684327.048441: 			E [1/1]
+1772684373.754826: 		S [02/26] empty_scenario_1
+1772684373.887732: 			E [1/1]
+1772684418.439031: 		S [03/26] empty_scenario_2
+1772684418.566102: 			E [1/1]
+1772684467.335188: 		S [04/26] empty_scenario_3
+1772684467.459805: 			E [1/1]
+1772684527.262097: 		S [05/26] empty_scenario_4
+1772684527.387365: 			E [1/1]
+1772684580.299876: 		S [06/26] empty_scenario_5
+1772684580.423198: 			E [1/1]
+1772684636.871505: 		S [07/26] empty_scenario_6
+1772684636.998872: 			E [1/1]
+1772684680.613847: 		S [08/26] empty_scenario_7
+1772684680.738728: 			E [1/1]
+1772684722.947626: 		S [09/26] empty_scenario_8
+1772684723.078582: 			E [1/1]
+1772684776.219998: 		S [10/26] empty_scenario_9
+1772684776.366420: 			E [1/1]
+1772684818.496176: 		S [11/26] empty_scenario_10
+1772684818.619909: 			E [1/1]
+1772684867.194714: 		S [12/26] empty_scenario_11
+1772684867.320849: 			E [1/1]
+1772684913.672616: 		S [13/26] empty_scenario_12
+1772684913.798425: 			E [1/1]
+1772684968.015297: 		S [14/26] empty_scenario_13
+1772684968.146533: 			E [1/1]
+1772685017.651894: 		S [15/26] empty_scenario_14
+1772685017.776599: 			E [1/1]
+1772685072.924220: 		S [16/26] empty_scenario_15
+1772685073.057425: 			E [1/1]
+1772685121.998808: 		S [17/26] empty_scenario_16
+1772685122.130891: 			E [1/1]
+1772685177.754195: 		S [18/26] empty_scenario_17
+1772685177.879362: 			E [1/1]
+1772685228.562073: 		S [19/26] empty_scenario_18
+1772685228.697623: 			E [1/1]
+1772685276.235682: 		S [20/26] empty_scenario_19
+1772685276.378299: 			E [1/1]
+1772685322.817641: 		S [21/26] empty_scenario_20
+1772685322.957108: 			E [1/1]
+1772685366.663725: 		S [22/26] empty_scenario_21
+1772685366.825510: 			E [1/1]
+1772685415.077942: 		S [23/26] empty_scenario_22
+1772685415.213704: 			E [1/1]
+1772685476.550991: 		S [24/26] empty_scenario_23
+1772685476.694572: 			E [1/1]
+1772685525.422629: 		S [25/26] empty_scenario_24
+1772685525.558441: 			E [1/1]
+1772685572.664902: 		S [26/26] empty_scenario_25
+1772685572.808131: 			E [1/1]
+1772685613.098859: BENCHMARK COMPLETED SUCCESSFULLY

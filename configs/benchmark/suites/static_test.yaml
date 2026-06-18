@@ -1,0 +1,10 @@
+stages:
+  - name: static_test_0
+    episodes: 1
+    robot: rto
+    map: evaluation_floor
+    tm_robots: scenario
+    tm_obstacles: scenario
+    config:
+      SCENARIO:
+        file: no_agents.json

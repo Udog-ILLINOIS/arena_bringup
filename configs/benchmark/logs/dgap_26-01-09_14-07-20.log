@@ -1,0 +1,39 @@
+run dgap_26-01-09_14-07-20
+of contest dgap with 1 contestants
+on suite hospital_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1767985640.257916: 	C [1/1] dgap
+1767985640.258199: 		S [01/26] arena_hospital_large_scenario_0
+1767985640.300583: 868600
+1767985651.087072: 			E [1/1]
+1767985740.556931: 		S [02/26] arena_hospital_large_scenario_1
+1767985740.757618: 			E [1/1]
+1767985800.717613: 		S [03/26] arena_hospital_large_scenario_2
+1767985800.927094: 			E [1/1]
+1767985972.424392: 		S [04/26] arena_hospital_large_scenario_3
+1767985972.621837: 			E [1/1]
+1767986054.799424: 		S [05/26] arena_hospital_large_scenario_4
+1767986054.982126: 			E [1/1]
+1767986243.073030: 		S [06/26] arena_hospital_large_scenario_5
+1767986243.261339: 			E [1/1]
+1767986433.914700: 		S [07/26] arena_hospital_large_scenario_6
+1767986434.104622: 			E [1/1]
+1767986625.432746: 		S [08/26] arena_hospital_large_scenario_7
+1767986625.595284: 			E [1/1]
+1767986815.537159: 		S [09/26] arena_hospital_large_scenario_8
+1767986815.761154: 			E [1/1]
+1767987006.111730: 		S [10/26] arena_hospital_large_scenario_9
+1767987006.306355: 			E [1/1]
+1767987196.070471: 		S [11/26] arena_hospital_large_scenario_10
+1767987196.239017: 			E [1/1]
+1767987386.291792: 		S [12/26] arena_hospital_large_scenario_11
+1767987386.511075: 			E [1/1]
+1767987576.223269: 		S [13/26] arena_hospital_large_scenario_12
+1767987576.392055: 			E [1/1]
+1767987765.802360: 		S [14/26] arena_hospital_large_scenario_13
+1767987765.972867: 			E [1/1]

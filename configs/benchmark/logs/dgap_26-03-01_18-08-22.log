@@ -1,0 +1,64 @@
+run dgap_26-03-01_18-08-22
+of contest dgap with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1772406502.505521: 	C [1/1] dgap
+1772406502.505712: 		S [01/26] empty_scenario_0
+1772406502.544497: 3646003
+1772406512.362075: 			E [1/1]
+1772406549.110474: 		S [02/26] empty_scenario_1
+1772406549.250442: 			E [1/1]
+1772406587.653195: 		S [03/26] empty_scenario_2
+1772406587.776399: 			E [1/1]
+1772406634.777357: 		S [04/26] empty_scenario_3
+1772406634.897131: 			E [1/1]
+1772406698.368612: 		S [05/26] empty_scenario_4
+1772406698.488332: 			E [1/1]
+1772406744.211828: 		S [06/26] empty_scenario_5
+1772406744.337063: 			E [1/1]
+1772406797.216415: 		S [07/26] empty_scenario_6
+1772406797.355110: 			E [1/1]
+1772406841.225659: 		S [08/26] empty_scenario_7
+1772406841.348814: 			E [1/1]
+1772406880.621037: 		S [09/26] empty_scenario_8
+1772406880.747294: 			E [1/1]
+1772406929.949157: 		S [10/26] empty_scenario_9
+1772406930.081649: 			E [1/1]
+1772406978.074108: 		S [11/26] empty_scenario_10
+1772406978.183066: 			E [1/1]
+1772407025.654027: 		S [12/26] empty_scenario_11
+1772407025.774370: 			E [1/1]
+1772407078.962924: 		S [13/26] empty_scenario_12
+1772407079.110792: 			E [1/1]
+1772407123.055007: 		S [14/26] empty_scenario_13
+1772407123.168864: 			E [1/1]
+1772407171.100398: 		S [15/26] empty_scenario_14
+1772407171.211587: 			E [1/1]
+1772407216.613892: 		S [16/26] empty_scenario_15
+1772407216.814184: 			E [1/1]
+1772407262.254282: 		S [17/26] empty_scenario_16
+1772407262.396430: 			E [1/1]
+1772407319.395247: 		S [18/26] empty_scenario_17
+1772407319.507576: 			E [1/1]
+1772407362.181619: 		S [19/26] empty_scenario_18
+1772407362.331675: 			E [1/1]
+1772407396.104511: 		S [20/26] empty_scenario_19
+1772407396.225719: 			E [1/1]
+1772407445.494106: 		S [21/26] empty_scenario_20
+1772407445.644861: 			E [1/1]
+1772407487.392661: 		S [22/26] empty_scenario_21
+1772407487.544482: 			E [1/1]
+1772407527.850114: 		S [23/26] empty_scenario_22
+1772407527.973405: 			E [1/1]
+1772407580.600689: 		S [24/26] empty_scenario_23
+1772407580.721072: 			E [1/1]
+1772407621.619743: 		S [25/26] empty_scenario_24
+1772407621.770343: 			E [1/1]
+1772407659.393483: 		S [26/26] empty_scenario_25
+1772407659.520056: 			E [1/1]
+1772407691.038181: BENCHMARK COMPLETED SUCCESSFULLY

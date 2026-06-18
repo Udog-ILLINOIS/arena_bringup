@@ -1,0 +1,32 @@
+run dgap_26-06-04_12-22-16
+of contest dgap with 1 contestants
+on suite map_empty with 1 stages
+total of 30 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 751285955\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: smartgap_scenario13.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1780590136.341816: 	C [1/1] dgap
+1780590136.342201: 		S [1/1] empty_scenario_0
+1780590136.381520: 3567491
+1780590146.109329: 			E [01/30]
+1780590180.938695: 			E [02/30]
+1780590217.283110: 			E [03/30]
+1780590251.136664: 			E [04/30]
+1780590289.682946: 			E [05/30]
+1780590322.336985: 			E [06/30]
+1780590358.316868: 			E [07/30]
+1780590391.390098: 			E [08/30]
+1780590426.231302: 			E [09/30]
+1780590458.991125: 			E [10/30]
+1780590491.975370: 			E [11/30]
+1780590525.965097: 			E [12/30]
+1780590558.693636: 			E [13/30]
+1780590593.058428: 			E [14/30]
+1780590625.673898: 			E [15/30]
+1780590658.455552: 			E [16/30]
+1780590691.233792: 			E [17/30]
+1780590724.381567: 			E [18/30]
+1780590756.544985: 			E [19/30]
+1780590791.098140: 			E [20/30]

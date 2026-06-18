@@ -1,0 +1,41 @@
+run dgap_26-01-10_08-28-20
+of contest dgap with 1 contestants
+on suite hospital_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1768051700.611920: 	C [1/1] dgap
+1768051700.612117: 		S [01/26] arena_hospital_large_scenario_0
+1768051700.655223: 1071605
+1768051711.952272: 			E [1/1]
+1768051799.919239: 		S [02/26] arena_hospital_large_scenario_1
+1768051800.146570: 			E [1/1]
+1768051873.675369: 		S [03/26] arena_hospital_large_scenario_2
+1768051873.865877: 			E [1/1]
+1768051964.261776: 		S [04/26] arena_hospital_large_scenario_3
+1768051964.444463: 			E [1/1]
+1768052108.422596: 		S [05/26] arena_hospital_large_scenario_4
+1768052108.617438: 			E [1/1]
+1768052297.100634: 		S [06/26] arena_hospital_large_scenario_5
+1768052297.261118: 			E [1/1]
+1768052486.200190: 		S [07/26] arena_hospital_large_scenario_6
+1768052486.361848: 			E [1/1]
+1768052575.695798: 		S [08/26] arena_hospital_large_scenario_7
+1768052575.853549: 			E [1/1]
+1768052667.574093: 		S [09/26] arena_hospital_large_scenario_8
+1768052667.725095: 			E [1/1]
+1768052781.096495: 		S [10/26] arena_hospital_large_scenario_9
+1768052781.277895: 			E [1/1]
+1768052970.192040: 		S [11/26] arena_hospital_large_scenario_10
+1768052970.395088: 			E [1/1]
+1768053159.865680: 		S [12/26] arena_hospital_large_scenario_11
+1768053160.062875: 			E [1/1]
+1768053356.033737: 		S [13/26] arena_hospital_large_scenario_12
+1768053356.251581: 			E [1/1]
+1768053549.800377: 		S [14/26] arena_hospital_large_scenario_13
+1768053549.965082: 			E [1/1]
+1768053743.082413: 		S [15/26] arena_hospital_large_scenario_14
+1768053743.283260: 			E [1/1]

@@ -1,0 +1,16 @@
+run dgap_26-01-25_06-25-59
+of contest dgap with 1 contestants
+on suite CS3_approaching with 1 stages
+total of 1000 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1769340359.744243: 	C [1/1] dgap
+1769340359.744815: 		S [1/1] CS3_approaching
+1769340359.791498: 47991
+1769340369.530388: 			E [0001/1000]
+1769340387.029664: 			E [0002/1000]
+1769340401.896563: 			E [0003/1000]
+1769340417.762962: 			E [0004/1000]

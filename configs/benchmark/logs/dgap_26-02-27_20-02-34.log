@@ -1,0 +1,47 @@
+run dgap_26-02-27_20-02-34
+of contest dgap with 1 contestants
+on suite factory_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1772240554.401700: 	C [1/1] dgap
+1772240554.401879: 		S [01/26] factory_scenario_0
+1772240554.439534: 3093807
+1772240564.800681: 			E [1/1]
+1772240641.418312: 		S [02/26] factory_scenario_1
+1772240641.567788: 			E [1/1]
+1772240690.979730: 		S [03/26] factory_scenario_2
+1772240691.109589: 			E [1/1]
+1772240879.674265: 		S [04/26] factory_scenario_3
+1772240879.813977: 			E [1/1]
+1772241069.657183: 		S [05/26] factory_scenario_4
+1772241069.806983: 			E [1/1]
+1772241259.923557: 		S [06/26] factory_scenario_5
+1772241260.068118: 			E [1/1]
+1772241449.534643: 		S [07/26] factory_scenario_6
+1772241449.679386: 			E [1/1]
+1772241639.260136: 		S [08/26] factory_scenario_7
+1772241639.399864: 			E [1/1]
+1772241829.096574: 		S [09/26] factory_scenario_8
+1772241829.240342: 			E [1/1]
+1772242019.424913: 		S [10/26] factory_scenario_9
+1772242019.569838: 			E [1/1]
+1772242208.696266: 		S [11/26] factory_scenario_10
+1772242208.852097: 			E [1/1]
+1772242398.432344: 		S [12/26] factory_scenario_11
+1772242398.580020: 			E [1/1]
+1772242588.065193: 		S [13/26] factory_scenario_12
+1772242588.219620: 			E [1/1]
+1772242777.382663: 		S [14/26] factory_scenario_13
+1772242777.516641: 			E [1/1]
+1772242966.385175: 		S [15/26] factory_scenario_14
+1772242966.562651: 			E [1/1]
+1772243155.787235: 		S [16/26] factory_scenario_15
+1772243155.933144: 			E [1/1]
+1772243344.983655: 		S [17/26] factory_scenario_16
+1772243345.141843: 			E [1/1]
+1772243534.027283: 		S [18/26] factory_scenario_17
+1772243534.183912: 			E [1/1]

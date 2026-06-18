@@ -1,0 +1,9 @@
+suite:
+  config: factory.yaml
+  # scale_episodes: 1
+
+contest:
+  config: teb.yaml
+
+general:
+  simulator: flatland

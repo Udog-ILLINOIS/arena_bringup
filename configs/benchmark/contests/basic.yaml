@@ -1,0 +1,30 @@
+contestants:
+  # - name: teb
+  #   local_planner: teb
+
+  # - name: cohan
+  #   local_planner: cohan
+
+  # - name: mpc
+  #   local_planner: mpc
+  
+  # - name: dwa
+  #   local_planner: dwa
+
+  # - name: rlca
+  #   local_planner: rlca
+
+  # - name: trail
+  #   local_planner: trail
+
+  # - name: lflh
+  #   local_planner: lflh
+
+  # - name: cadrl
+  #   local_planner: cadrl
+
+  # - name: pgap # what you want it to be called in logs
+  #   local_planner: pgap # needs to match file naming
+
+  - name: dgap
+    local_planner: dgap

@@ -1,0 +1,32 @@
+run dgap_26-06-02_10-11-34
+of contest dgap with 1 contestants
+on suite 50ped_daniel with 10 stages
+total of 10 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 843009320\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: 0_50ped_middle_start_v4.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1780409494.094094: 	C [1/1] dgap
+1780409494.094296: 		S [01/10] gru_learn_scenario_2
+1780409494.133904: 3303034
+1780409504.685434: 			E [1/1]
+1780409563.966702: 		S [02/10] gru_learn_scenario_3
+1780409564.116671: 			E [1/1]
+1780409624.778163: 		S [03/10] gru_learn_scenario_4
+1780409624.934117: 			E [1/1]
+1780409696.797879: 		S [04/10] gru_learn_scenario_5
+1780409696.937310: 			E [1/1]
+1780409771.905908: 		S [05/10] gru_learn_scenario_6
+1780409772.060765: 			E [1/1]
+1780409844.819598: 		S [06/10] gru_learn_scenario_7
+1780409844.978387: 			E [1/1]
+1780409924.322005: 		S [07/10] gru_learn_scenario_8
+1780409924.479670: 			E [1/1]
+1780410169.240909: 		S [08/10] gru_learn_scenario_9
+1780410169.394610: 			E [1/1]
+1780410236.351311: 		S [09/10] gru_learn_scenario_10
+1780410236.501183: 			E [1/1]
+1780410361.231465: 		S [10/10] gru_learn_scenario_11
+1780410361.393678: 			E [1/1]
+1780410411.680080: BENCHMARK COMPLETED SUCCESSFULLY

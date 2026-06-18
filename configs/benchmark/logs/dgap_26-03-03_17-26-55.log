@@ -1,0 +1,45 @@
+run dgap_26-03-03_17-26-55
+of contest dgap with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1772576815.699645: 	C [1/1] dgap
+1772576815.699832: 		S [01/26] empty_scenario_0
+1772576815.748606: 3750859
+1772576826.056519: 			E [1/1]
+1772576872.196609: 		S [02/26] empty_scenario_1
+1772576872.323494: 			E [1/1]
+1772576913.970652: 		S [03/26] empty_scenario_2
+1772576914.094472: 			E [1/1]
+1772576957.581215: 		S [04/26] empty_scenario_3
+1772576957.705997: 			E [1/1]
+1772577008.988238: 		S [05/26] empty_scenario_4
+1772577009.112910: 			E [1/1]
+1772577057.786337: 		S [06/26] empty_scenario_5
+1772577057.901536: 			E [1/1]
+1772577106.105006: 		S [07/26] empty_scenario_6
+1772577106.229618: 			E [1/1]
+1772577295.625595: 		S [08/26] empty_scenario_7
+1772577295.764560: 			E [1/1]
+1772577486.603347: 		S [09/26] empty_scenario_8
+1772577486.751999: 			E [1/1]
+1772577676.624648: 		S [10/26] empty_scenario_9
+1772577676.752479: 			E [1/1]
+1772577866.228736: 		S [11/26] empty_scenario_10
+1772577866.354528: 			E [1/1]
+1772578056.779059: 		S [12/26] empty_scenario_11
+1772578056.901615: 			E [1/1]
+1772578247.118095: 		S [13/26] empty_scenario_12
+1772578247.251251: 			E [1/1]
+1772578436.939713: 		S [14/26] empty_scenario_13
+1772578437.064649: 			E [1/1]
+1772578626.612637: 		S [15/26] empty_scenario_14
+1772578626.741640: 			E [1/1]
+1772578816.126047: 		S [16/26] empty_scenario_15
+1772578816.261715: 			E [1/1]
+1772579005.563643: 		S [17/26] empty_scenario_16
+1772579005.689891: 			E [1/1]

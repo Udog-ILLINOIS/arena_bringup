@@ -1,0 +1,45 @@
+run dgap_26-01-09_03-37-43
+of contest dgap with 1 contestants
+on suite factory_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1767947863.131742: 	C [1/1] dgap
+1767947863.131963: 		S [01/26] factory_scenario_0
+1767947863.172525: 700835
+1767947873.724407: 			E [1/1]
+1767947933.382248: 		S [02/26] factory_scenario_1
+1767947933.528100: 			E [1/1]
+1767947984.856601: 		S [03/26] factory_scenario_2
+1767947985.030819: 			E [1/1]
+1767948071.630579: 		S [04/26] factory_scenario_3
+1767948071.776467: 			E [1/1]
+1767948166.243175: 		S [05/26] factory_scenario_4
+1767948166.384000: 			E [1/1]
+1767948275.308261: 		S [06/26] factory_scenario_5
+1767948275.453383: 			E [1/1]
+1767948401.515360: 		S [07/26] factory_scenario_6
+1767948401.661785: 			E [1/1]
+1767948458.744962: 		S [08/26] factory_scenario_7
+1767948458.875570: 			E [1/1]
+1767948536.484603: 		S [09/26] factory_scenario_8
+1767948536.624532: 			E [1/1]
+1767948621.663786: 		S [10/26] factory_scenario_9
+1767948621.840993: 			E [1/1]
+1767948718.938076: 		S [11/26] factory_scenario_10
+1767948719.077689: 			E [1/1]
+1767948801.104473: 		S [12/26] factory_scenario_11
+1767948801.247373: 			E [1/1]
+1767948998.937160: 		S [13/26] factory_scenario_12
+1767948999.083259: 			E [1/1]
+1767949197.439147: 		S [14/26] factory_scenario_13
+1767949197.582431: 			E [1/1]
+1767949392.221143: 		S [15/26] factory_scenario_14
+1767949392.406067: 			E [1/1]
+1767949586.478947: 		S [16/26] factory_scenario_15
+1767949586.624931: 			E [1/1]
+1767949780.017123: 		S [17/26] factory_scenario_16
+1767949780.161865: 			E [1/1]

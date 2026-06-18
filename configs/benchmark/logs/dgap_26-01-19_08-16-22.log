@@ -1,0 +1,45 @@
+run dgap_26-01-19_08-16-22
+of contest dgap with 1 contestants
+on suite factory_comprehensive_edited with 23 stages
+total of 23 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1768828582.878852: 	C [1/1] dgap
+1768828582.879315: 		S [01/23] factory_scenario_0
+1768828582.923250: 3329364
+1768828593.613108: 			E [1/1]
+1768828643.450551: 		S [02/23] factory_scenario_1
+1768828643.600750: 			E [1/1]
+1768828704.324767: 		S [03/23] factory_scenario_2
+1768828704.453194: 			E [1/1]
+1768828774.160425: 		S [04/23] factory_scenario_3
+1768828774.292080: 			E [1/1]
+1768828853.165777: 		S [05/23] factory_scenario_4
+1768828853.292924: 			E [1/1]
+1768829041.262496: 		S [06/23] factory_scenario_8
+1768829041.390510: 			E [1/1]
+1768829228.385755: 		S [07/23] factory_scenario_9
+1768829228.529329: 			E [1/1]
+1768829415.112454: 		S [08/23] factory_scenario_10
+1768829415.256918: 			E [1/1]
+1768829602.475161: 		S [09/23] factory_scenario_11
+1768829602.608893: 			E [1/1]
+1768829789.012423: 		S [10/23] factory_scenario_12
+1768829789.155982: 			E [1/1]
+1768829974.700156: 		S [11/23] factory_scenario_13
+1768829974.829194: 			E [1/1]
+1768830160.413748: 		S [12/23] factory_scenario_14
+1768830160.593759: 			E [1/1]
+1768830346.343622: 		S [13/23] factory_scenario_15
+1768830346.486206: 			E [1/1]
+1768830531.779784: 		S [14/23] factory_scenario_16
+1768830531.925269: 			E [1/1]
+1768830717.780473: 		S [15/23] factory_scenario_17
+1768830717.924042: 			E [1/1]
+1768830904.943370: 		S [16/23] factory_scenario_18
+1768830905.111134: 			E [1/1]
+1768831093.065550: 		S [17/23] factory_scenario_19
+1768831093.210394: 			E [1/1]

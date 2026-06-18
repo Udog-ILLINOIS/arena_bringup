@@ -1,0 +1,16 @@
+run dgap_26-06-16_00-28-18
+of contest dgap with 1 contestants
+on suite CS1_reopening with 1 stages
+total of 1 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 843009320\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: 0_50ped_middle_start_v4.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1"
+================================================================================
+
+1781584098.224041: 	C [1/1] dgap
+1781584098.224222: 		S [1/1] CS1_reopening
+1781584098.276736: 1925844
+1781584109.363306: 			E [1/1]
+1781584109.673260: 			E [1/1]
+1781584172.339732: BENCHMARK COMPLETED SUCCESSFULLY
+1781584179.065081: BENCHMARK COMPLETED SUCCESSFULLY

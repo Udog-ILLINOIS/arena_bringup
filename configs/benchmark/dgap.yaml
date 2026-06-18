@@ -1,0 +1,8 @@
+suite:
+  config: comprehensive.yaml
+
+contest:
+  config: dgap.yaml
+
+general:
+  simulator: flatland

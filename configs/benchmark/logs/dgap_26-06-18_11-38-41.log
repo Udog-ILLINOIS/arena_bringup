@@ -1,0 +1,41 @@
+run dgap_26-06-18_11-38-41
+of contest dgap with 1 contestants
+on suite comprehensive_factory with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 843009320\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: 0_50ped_middle_start_v4.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1"
+================================================================================
+
+1781797121.557632: 	C [1/1] dgap
+1781797121.557797: 		S [01/26] factory_scenario_0
+1781797121.613144: 2489640
+1781797132.893984: 			E [1/1]
+1781797179.830935: 		S [02/26] factory_scenario_1
+1781797179.979299: 			E [1/1]
+1781797236.733147: 		S [03/26] factory_scenario_2
+1781797236.882713: 			E [1/1]
+1781797298.078372: 		S [04/26] factory_scenario_3
+1781797298.222680: 			E [1/1]
+1781797356.949487: 		S [05/26] factory_scenario_4
+1781797357.097328: 			E [1/1]
+1781797418.730353: 		S [06/26] factory_scenario_5
+1781797418.886975: 			E [1/1]
+1781797472.633244: 		S [07/26] factory_scenario_6
+1781797472.778952: 			E [1/1]
+1781797533.880421: 		S [08/26] factory_scenario_7
+1781797534.042919: 			E [1/1]
+1781797591.700375: 		S [09/26] factory_scenario_8
+1781797591.854421: 			E [1/1]
+1781797647.871336: 		S [10/26] factory_scenario_9
+1781797648.022033: 			E [1/1]
+1781797706.802414: 		S [11/26] factory_scenario_10
+1781797706.957561: 			E [1/1]
+1781797757.939908: 		S [12/26] factory_scenario_11
+1781797758.096707: 			E [1/1]
+1781797811.075749: 		S [13/26] factory_scenario_12
+1781797811.240136: 			E [1/1]
+1781798007.155227: 		S [14/26] factory_scenario_13
+1781798007.315264: 			E [1/1]
+1781798203.228274: 		S [15/26] factory_scenario_14
+1781798203.386375: 			E [1/1]

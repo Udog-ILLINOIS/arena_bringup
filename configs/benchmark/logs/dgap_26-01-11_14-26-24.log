@@ -1,0 +1,45 @@
+run dgap_26-01-11_14-26-24
+of contest dgap with 1 contestants
+on suite empty_comprehensive with 26 stages
+total of 26 episodes
+
+Simulator: flatland
+Base Config: "PARAMETRIZED:\n  file: default.xml\nRANDOM:\n  dynamic:\n    max: 15\n    min: 3\n    models:\n    - actor1\n  interactive:\n    max: 0\n    min: 0\n    models:\n    - shelf\n  seed: 1318482981\n  static:\n    max: 10\n    min: 5\n    models:\n    - shelf\nSCENARIO:\n  file: raw_simp_gaps_ex_dynamic.json\nSTAGED:\n  curriculum: default.yaml\n  index: 0\nepisodes: -1\n"
+================================================================================
+
+1768159584.788827: 	C [1/1] dgap
+1768159584.789186: 		S [01/26] empty_scenario_0
+1768159584.826391: 1357400
+1768159594.954294: 			E [1/1]
+1768159660.353565: 		S [02/26] empty_scenario_1
+1768159660.496894: 			E [1/1]
+1768159721.834379: 		S [03/26] empty_scenario_2
+1768159721.972432: 			E [1/1]
+1768159788.800546: 		S [04/26] empty_scenario_3
+1768159788.939563: 			E [1/1]
+1768159873.499232: 		S [05/26] empty_scenario_4
+1768159873.621793: 			E [1/1]
+1768159951.202944: 		S [06/26] empty_scenario_5
+1768159951.344736: 			E [1/1]
+1768160032.474536: 		S [07/26] empty_scenario_6
+1768160032.602680: 			E [1/1]
+1768160112.742631: 		S [08/26] empty_scenario_7
+1768160112.904630: 			E [1/1]
+1768160178.214795: 		S [09/26] empty_scenario_8
+1768160178.356284: 			E [1/1]
+1768160277.923980: 		S [10/26] empty_scenario_9
+1768160278.056808: 			E [1/1]
+1768160359.541618: 		S [11/26] empty_scenario_10
+1768160359.677461: 			E [1/1]
+1768160452.711386: 		S [12/26] empty_scenario_11
+1768160452.858625: 			E [1/1]
+1768160550.815958: 		S [13/26] empty_scenario_12
+1768160550.955389: 			E [1/1]
+1768160618.021409: 		S [14/26] empty_scenario_13
+1768160618.161280: 			E [1/1]
+1768160819.721650: 		S [15/26] empty_scenario_14
+1768160819.873537: 			E [1/1]
+1768161024.935076: 		S [16/26] empty_scenario_15
+1768161025.078866: 			E [1/1]
+1768161228.717482: 		S [17/26] empty_scenario_16
+1768161228.850677: 			E [1/1]
